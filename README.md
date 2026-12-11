@@ -17,7 +17,7 @@ A ready-to-use build of **CoreProtect 25.2**, a block logging and rollback plugi
 
 ## Installation
 
-1. Download `CoreProtect-25.2.jar` from this repository.
+1. Download `CoreProtect-25.2.jar` from the [latest release](https://github.com/gosho569/Core-Protect-25.2/releases/latest).
 2. Put it in your server's `plugins` folder.
 3. Restart the server (don't use `/reload`).
 4. Change the settings in `plugins/CoreProtect/config.yml` if you need to.
