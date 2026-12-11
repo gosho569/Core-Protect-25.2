@@ -17,7 +17,7 @@ A ready-to-use build of **CoreProtect 25.2**, a block logging and rollback plugi
 
 ## Installation
 
-1. Download `CoreProtect-25.2.jar` from the [latest release](https://github.com/gosho569/Core-Protect-25.2/releases/latest).
+1. Download `CoreProtect-25.2.jar`
 2. Put it in your server's `plugins` folder.
 3. Restart the server (don't use `/reload`).
 4. Change the settings in `plugins/CoreProtect/config.yml` if you need to.
@@ -35,6 +35,3 @@ A ready-to-use build of **CoreProtect 25.2**, a block logging and rollback plugi
 Example: `/co rollback u:Steve t:2h r:20` undoes everything Steve did in the last 2 hours within 20 blocks of you.
 
 ## Credits and license
-
-All credit goes to the original authors of CoreProtect (PlayPro).
-CoreProtect is licensed under the Artistic License 2.0. See the [original repository](https://github.com/PlayPro/CoreProtect) for details.
