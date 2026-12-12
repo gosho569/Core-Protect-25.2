@@ -1,6 +1,6 @@
-# CoreProtect 25.2 for Minecraft 26.3
+# CoreProtect 25.2 for Minecraft 26.3 and 26.4
 
-A ready-to-use build of **CoreProtect 25.2**, a block logging and rollback plugin for Minecraft 26.3 servers.
+A ready-to-use build of **CoreProtect 25.2**, a block logging and rollback plugin for Minecraft 26.3 and 26.4 servers.
 
 > **Note:** This is not the official repository. CoreProtect is made by PlayPro.
 > Source code and official releases: https://github.com/PlayPro/CoreProtect
@@ -13,11 +13,11 @@ A ready-to-use build of **CoreProtect 25.2**, a block logging and rollback plugi
 
 ## Requirements
 
-- A Minecraft **26.3** server (Paper, Spigot, Bukkit, Folia or a compatible fork)
+- A Minecraft **26.3** or **26.4** server (Paper, Spigot, Bukkit, Folia or a compatible fork)
 
 ## Installation
 
-1. Download `CoreProtect-25.2.jar`
+1. Download `CoreProtect-25.2.jar` from the [latest release](https://github.com/gosho569/Core-Protect-25.2/releases/latest).
 2. Put it in your server's `plugins` folder.
 3. Restart the server (don't use `/reload`).
 4. Change the settings in `plugins/CoreProtect/config.yml` if you need to.
@@ -35,3 +35,6 @@ A ready-to-use build of **CoreProtect 25.2**, a block logging and rollback plugi
 Example: `/co rollback u:Steve t:2h r:20` undoes everything Steve did in the last 2 hours within 20 blocks of you.
 
 ## Credits and license
+
+All credit goes to the original authors of CoreProtect (PlayPro).
+CoreProtect is licensed under the Artistic License 2.0. See the [original repository](https://github.com/PlayPro/CoreProtect) for details.
